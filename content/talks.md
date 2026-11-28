@@ -13,12 +13,6 @@ styles = ["talks"]
 
 ### 2026
 
-#### High Dimensional Expanders II: Coboundary and Cocycle Expansion
-
-TIFR, Student Seminar
-
-[Link](https://www.tcs.tifr.res.in/~student_seminar/talks/2026-12-04/)
-
 #### Introduction to High Dimensional Expanders
 
 TIFR, Student Seminar
